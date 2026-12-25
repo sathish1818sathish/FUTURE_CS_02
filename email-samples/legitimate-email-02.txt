@@ -1,0 +1,40 @@
+EMAIL SAMPLE ID: EMAIL-07
+
+CATEGORY: Legitimate
+EMAIL TYPE: Company Communication
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Internship Orientation Meeting
+
+FROM: hr@company.example
+
+EMAIL BODY:
+
+Dear Intern,
+
+We would like to inform you that the internship orientation meeting has been scheduled.
+
+The meeting details and instructions will be shared through the official company communication channel.
+
+Please contact the HR department if you have any questions.
+
+Regards,
+Human Resources Department
+
+OBSERVED CHARACTERISTICS:
+
+1. Clear communication purpose.
+2. Professional language.
+3. No suspicious urgency.
+4. No request for confidential credentials.
+5. Provides an appropriate communication channel.
+
+RISK CLASSIFICATION: SAFE (Illustrative)
+
+ANALYSIS:
+
+The message provides routine internship information and does not contain obvious credential collection or payment requests.
+
+RECOMMENDATION:
+
+Verify the sender's identity and meeting details through the company's official communication channel.

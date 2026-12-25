@@ -1,0 +1,40 @@
+EMAIL SAMPLE ID: EMAIL-03
+
+CATEGORY: Phishing
+ATTACK TYPE: Fake Job Offer
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Congratulations! You Have Been Selected for a Job
+
+FROM: careers@instant-job-offer.example
+
+EMAIL BODY:
+
+Dear Candidate,
+
+Congratulations! You have been selected for an immediate work-from-home opportunity.
+
+No interview is required.
+
+Please submit your personal details and registration payment to confirm your position.
+
+Regards,
+Recruitment Team
+
+IDENTIFIED INDICATORS:
+
+1. Unverified recruitment source.
+2. Unrealistic job offer.
+3. No interview process.
+4. Registration payment request.
+5. Request for personal information.
+
+RISK CLASSIFICATION: PHISHING (Illustrative)
+
+ANALYSIS:
+
+The email uses an attractive employment opportunity to encourage the recipient to submit personal details and money.
+
+RECOMMENDATION:
+
+Verify job offers through the organization's official careers portal. Never pay unexpected recruitment or registration fees without independent verification.

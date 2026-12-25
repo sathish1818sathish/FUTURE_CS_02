@@ -1,0 +1,38 @@
+EMAIL SAMPLE ID: EMAIL-05
+
+CATEGORY: Phishing
+ATTACK TYPE: Password Reset Scam
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Your Password Reset Request Is Pending
+
+FROM: account-support@password-reset.example
+
+EMAIL BODY:
+
+Dear User,
+
+We received a password reset request for your account.
+
+If you did not request this change, verify your account immediately to prevent unauthorized access.
+
+Regards,
+Account Support Team
+
+IDENTIFIED INDICATORS:
+
+1. Unexpected password reset notification.
+2. Unverified sender.
+3. Urgency-based language.
+4. Suspicious verification request.
+5. Possible credential theft attempt.
+
+RISK CLASSIFICATION: PHISHING (Illustrative)
+
+ANALYSIS:
+
+The message attempts to exploit concern about unauthorized account access and persuade the recipient to verify account information.
+
+RECOMMENDATION:
+
+Open the official service application or website independently and review account security notifications.

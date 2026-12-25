@@ -1,0 +1,40 @@
+EMAIL SAMPLE ID: EMAIL-04
+
+CATEGORY: Phishing
+ATTACK TYPE: Fake Delivery Notification
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Delivery Failed – Action Required
+
+FROM: delivery@parcel-tracking.example
+
+EMAIL BODY:
+
+Dear Customer,
+
+We were unable to deliver your package.
+
+Your delivery is currently on hold.
+
+Please review your delivery information to arrange another delivery attempt.
+
+Regards,
+Delivery Support Team
+
+IDENTIFIED INDICATORS:
+
+1. Unknown delivery sender.
+2. Unexpected delivery notification.
+3. Unverified tracking request.
+4. Potential personal information collection.
+5. Lack of identifiable shipment details.
+
+RISK CLASSIFICATION: PHISHING (Illustrative)
+
+ANALYSIS:
+
+The email creates concern about a delayed delivery and encourages the recipient to provide information through an unverified communication channel.
+
+RECOMMENDATION:
+
+Check shipment status directly through the official delivery company's website or application.

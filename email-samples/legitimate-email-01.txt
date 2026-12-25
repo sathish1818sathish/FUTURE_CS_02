@@ -1,0 +1,40 @@
+EMAIL SAMPLE ID: EMAIL-06
+
+CATEGORY: Legitimate
+EMAIL TYPE: College Notification
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Internal Assessment Examination Schedule
+
+FROM: academic-office@college.example
+
+EMAIL BODY:
+
+Dear Students,
+
+This is to inform you that the Internal Assessment Examination schedule has been published.
+
+Students are requested to refer to the official college notice board for examination dates and instructions.
+
+Please contact the academic office through the officially published contact details for clarification.
+
+Regards,
+Academic Office
+
+OBSERVED CHARACTERISTICS:
+
+1. Relevant academic communication.
+2. Clear communication purpose.
+3. No password or OTP request.
+4. Directs students to an official communication channel.
+5. No suspicious payment request.
+
+RISK CLASSIFICATION: SAFE (Illustrative)
+
+ANALYSIS:
+
+The message communicates academic information and directs students to an established communication channel.
+
+RECOMMENDATION:
+
+Confirm the sender and announcement through the official college communication system before acting on unexpected requests.

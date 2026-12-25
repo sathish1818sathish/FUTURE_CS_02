@@ -1,0 +1,40 @@
+EMAIL SAMPLE ID: EMAIL-02
+
+CATEGORY: Phishing
+ATTACK TYPE: Banking Impersonation
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Important: Bank Account Verification Required
+
+FROM: alerts@bank-security.example
+
+EMAIL BODY:
+
+Dear Customer,
+
+Your bank account has been temporarily restricted due to unusual activity.
+
+Please verify your account information to restore access.
+
+Failure to respond may result in continued account restrictions.
+
+Regards,
+Banking Security Department
+
+IDENTIFIED INDICATORS:
+
+1. Banking impersonation.
+2. Fear-based language.
+3. Unexpected account restriction.
+4. Request for sensitive information.
+5. Unverified sender identity.
+
+RISK CLASSIFICATION: PHISHING (Illustrative)
+
+ANALYSIS:
+
+The message imitates a bank security notification and attempts to persuade the recipient to provide account information.
+
+RECOMMENDATION:
+
+Never provide banking credentials or OTPs through email links. Contact the bank using its officially published contact details.

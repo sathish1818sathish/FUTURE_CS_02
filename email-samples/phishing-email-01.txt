@@ -1,0 +1,40 @@
+EMAIL SAMPLE ID: EMAIL-01
+
+CATEGORY: Phishing
+ATTACK TYPE: Fake Account Verification
+SOURCE TYPE: Synthetic Educational Example
+
+SUBJECT: Urgent: Your Account Will Be Locked
+
+FROM: security@account-verification.example
+
+EMAIL BODY:
+
+Dear User,
+
+We noticed suspicious activity on your account.
+
+To avoid account suspension, please verify your details immediately.
+
+Failure to verify within 24 hours may result in account suspension.
+
+Regards,
+Security Team
+
+IDENTIFIED INDICATORS:
+
+1. Generic greeting.
+2. Urgency and fear-based language.
+3. Unverified sender domain.
+4. Account verification request.
+5. Threat of account suspension.
+
+RISK CLASSIFICATION: PHISHING (Illustrative)
+
+ANALYSIS:
+
+The email attempts to create fear by warning the recipient about account suspension. It encourages immediate verification without establishing the sender's identity.
+
+RECOMMENDATION:
+
+Do not follow unexpected verification requests. Contact the service provider through its official website.

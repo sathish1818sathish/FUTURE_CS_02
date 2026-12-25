@@ -1,0 +1,27 @@
+# Environment files
+.env
+.env.local
+.env.production
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Editor settings
+.vscode/
+.idea/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Word temporary files
+~$*.docx
+
+# Private original email evidence
+evidence/raw-originals/
+
+# Private investigation exports
+private-evidence/
+confidential-headers/
